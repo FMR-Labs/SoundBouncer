@@ -175,7 +175,7 @@ void SoundBouncerDSP::ProcessEngine(sample** inputs, sample** outputs, int nFram
   
   // send filter and mode to reverb
   mReverb->SetEq(mParams.FreqRevFilter_HP, mParams.FreqRevFilter_LP);
-  mReverb->Select(mParams.Mode);
+  mReverb->Request(mParams.Mode);
 
   float tapFromDaw = mParams.delay_Mul * 48000.f * 60.f / bpmFromDAW;
   if( tapFromDaw > 48000.f)	tapFromDaw = 48000.f;

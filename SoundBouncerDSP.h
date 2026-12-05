@@ -7,7 +7,7 @@
 #include "../FMR_Library/FMR_Pedal/PedalConst.h"
 
 #include "../FMR_Library/FMR_Delay/FMR_Delay.h"
-#include "../FMR_Library/FMR_Reverb/FMR_Reverb.h"
+#include "../FMR_Library/FMR_Reverb/FMR_Reverb3.h"
 
 #include <memory>
 #include <array>
@@ -37,12 +37,6 @@ enum SdBr_EControlTags
 };
 
 template <typename T> class FMR_RateAdapter;
-
-class DelayStereo;
-
-class Reverb_SC;
-class Reverb_Plate;
-class Reverb_Spring;
 
 typedef struct
 {

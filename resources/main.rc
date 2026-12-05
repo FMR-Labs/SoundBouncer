@@ -206,9 +206,9 @@ BEGIN
         BEGIN
             VALUE "FileVersion", "1.0.0"
             VALUE "ProductVersion", "1.0.0"
-            VALUE "FileDescription", "Lump Sander"
-            VALUE "InternalName", "Lump Sander"
-            VALUE "ProductName", "Lump Sander"
+            VALUE "FileDescription", "Sound Bouncer"
+            VALUE "InternalName", "Sound Bouncer"
+            VALUE "ProductName", "Sound Bouncer"
             VALUE "CompanyName", "FMR-Labs"
             VALUE "LegalCopyright", "Copyright 2026 FMR"
             VALUE "LegalTrademarks", "VST is a trademark of Steinberg Media Technologies GmbH, Audio Unit is a trademark of Apple, Inc."

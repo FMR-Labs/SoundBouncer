@@ -7,9 +7,9 @@ list(APPEND PEDAL_SOURCES
   ${CMAKE_CURRENT_LIST_DIR}/SoundBouncerDSP.cpp
   ${CMAKE_CURRENT_LIST_DIR}/SoundBouncerGUI.cpp
   ${_FMR}/FMR_Lib/FMR_DSP_float.cpp
-  ${_FMR}/FMR_Reverb/FMR_Reverb.cpp
-  ${_FMR}/FMR_Reverb/FMR_Reverb_Costello.cpp
-  ${_FMR}/FMR_Reverb/FMR_Reverb_Plate.cpp
-  ${_FMR}/FMR_Reverb/FMR_Reverb_Spring.cpp
+  ${_FMR}/FMR_Reverb/FMR_Reverb3.cpp
+  ${_FMR}/FMR_Reverb/FMR_Reverb_SC.cpp
+  ${_FMR}/FMR_Reverb/FMR_Reverb_Pl.cpp
+  ${_FMR}/FMR_Reverb/FMR_Reverb_Sp.cpp
   ${_FMR}/FMR_Delay/FMR_Delay.cpp
   )
