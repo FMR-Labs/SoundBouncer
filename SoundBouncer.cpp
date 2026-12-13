@@ -9,7 +9,6 @@
 
 #include <algorithm>
 
-// utiliser struct Parameters et SoundBouncerDSP::SetParam pour ne pas dupliquer les infos ?
 SoundBouncer::SoundBouncer(const InstanceInfo& info) : iplug::Plugin(info, MakeConfig(SdBr_kNumParams, kNumPresets))
 {
   GetParam(SdBr_kDelay)->InitInt("Delay", 2048, 0, 4095);
