@@ -13,7 +13,7 @@ using iplug::sample;
 namespace
 {
   // Ordre = EParams du VST3 autonome. Noms stables : ne jamais les renommer.
-  constexpr const char* kParamNames[] = { "Delay", "Feedback", "MixD", "Size", "Filter", "MixR", "TypeD", "TypeR", "footSw1", "footSw2"};
+  constexpr const char* kParamNames[] = { "Delay", "Feedback", "MixD", "Size", "Filter", "MixR", "TypeR", "TypeD", "footSw1", "footSw2"};
   // Valeurs initiales de SoundBouncer.cpp, normalisées 0..1.
   constexpr float kParamDefaults[] = { 0.5f, 0.5f, 0.5f, 0.5f, 0.5f, 0.5f, 0, 0, 1, 1 };
 
@@ -221,8 +221,8 @@ void SoundBouncerDSP::ProcessEngine(sample** inputs, sample** outputs, int nFram
 		SetLed(SdBr_kCtrlLED_reverb, LedBleue, 0.0f, 0);
 	}
 	
-	inputL = inputs[0][s];
-	if( nChans > 1 )	inputR = inputs[1][s];
+	inputL = static_cast<float>(inputs[0][s]);
+	if( nChans > 1 )	inputR = static_cast<float>(inputs[1][s]);
 	else				inputR = 0.0f;
 
 	mDelayStereo->Process( inputL, inputR, &VoutDelayL, &VoutDelayR, mParams.delay_Tap, mParams.MixDelay, mParams.FeedBack, activateDelay );

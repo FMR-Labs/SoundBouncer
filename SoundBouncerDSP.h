@@ -59,7 +59,7 @@ public:
 	float MixDry = 0.9f;
 	
 	float delay_Mul = 1.0f;
-	unsigned short int Mode = 0;
+	unsigned char Mode = 0;
 	
     unsigned short int footSw1 = 1;
     unsigned short int footSw2 = 1;
