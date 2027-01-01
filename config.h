@@ -1,16 +1,16 @@
 #define PLUG_NAME "Sound Bouncer"
 #define PLUG_MFR "FMR-Labs"
-#define PLUG_VERSION_HEX 0x00010101
-#define PLUG_VERSION_STR "1.1.1"
+#define PLUG_VERSION_HEX 0x00010102
+#define PLUG_VERSION_STR "1.1.2"
 #define PLUG_UNIQUE_ID 'SdBr'
 #define PLUG_MFR_ID 'FMRL'
 #define PLUG_URL_STR "https://github.com/FMR-Labs"
 #define PLUG_EMAIL_STR "FMRLabsVST@gmail.com"
-#define PLUG_COPYRIGHT_STR "Copyright 2026 FMR Labs"
+#define PLUG_COPYRIGHT_STR "Copyright 2027 FMR Labs"
 #define PLUG_CLASS_NAME SoundBouncer
 
-#define BUNDLE_NAME "Sound Bouncer"
-#define BUNDLE_MFR "FMR-Labs"
+#define BUNDLE_NAME "SoundBouncer"
+#define BUNDLE_MFR "FMRLabs"
 #define BUNDLE_DOMAIN "com"
 
 #define SHARED_RESOURCES_SUBPATH "Sound Bouncer"

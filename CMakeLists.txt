@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.14)
-project(SoundBouncer VERSION 1.1.1)
+project(SoundBouncer VERSION 1.1.2)
 
 # C++20
 set(CMAKE_CXX_STANDARD 20)
@@ -20,6 +20,11 @@ include(${IPLUG2_DIR}/iPlug2.cmake)
 # See iPlug2/Scripts/cmake/IGraphics.cmake for all options
 
 find_package(iPlug2 REQUIRED)
+
+if(APPLE)
+  include(embed.cmake)
+  include_directories(${CMAKE_CURRENT_BINARY_DIR})
+endif()
 
 set(PEDAL_SOURCES "")
 include(${CMAKE_CURRENT_SOURCE_DIR}/pedal.cmake)

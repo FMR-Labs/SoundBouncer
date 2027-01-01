@@ -10,7 +10,7 @@
 			<key>factoryFunction</key>
 			<string>SoundBouncer_Factory</string>
 			<key>manufacturer</key>
-			<string>FMR Labs</string>
+			<string>FMRL</string>
 			<key>name</key>
 			<string>FMR Labs: SoundBouncer</string>
 			<key>sandboxSafe</key>
@@ -20,17 +20,17 @@
 			<key>type</key>
 			<string>aufx</string>
 			<key>version</key>
-			<integer>65793</integer>
+			<integer>65794</integer>
 		</dict>
 	</array>
 	<key>AudioUnit Version</key>
-	<string>0x00010101</string>
+	<string>0x00010102</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>English</string>
 	<key>CFBundleExecutable</key>
 	<string>SoundBouncer</string>
 	<key>CFBundleGetInfoString</key>
-	<string>SoundBouncer v1.1.1 Copyright 2026 FMR Labs</string>
+	<string>SoundBouncer v1.1.2 Copyright 2027 FMR Labs</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.FMRLabs.audiounit.SoundBouncer</string>
 	<key>CFBundleInfoDictionaryVersion</key>
@@ -40,11 +40,11 @@
 	<key>CFBundlePackageType</key>
 	<string>BNDL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.1.1</string>
+	<string>1.1.2</string>
 	<key>CFBundleSignature</key>
 	<string>SdBr</string>
 	<key>CFBundleVersion</key>
-	<string>1.1.1</string>
+	<string>1.1.2</string>
 	<key>CSResourcesFileMapped</key>
 	<true/>
 	<key>LSMinimumSystemVersion</key>
